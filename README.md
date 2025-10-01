@@ -1,0 +1,1 @@
+nag add ko ug play, stop, forward, backward, runtime sa component sir kay ang given output is automatic playing video mura siyag mahimog GIF or BOOMERANG IMAGE mao ako gi modify na dynamic na siya wala na nako gi change ang given external url sir kay for some reason dili siya mo start up if mag attach kog lain external url, thank you sir.
